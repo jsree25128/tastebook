@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TasteBook – Delicious Recipes at Your Fingertips. Explore kitchen-tested recipes across Breakfast, Lunch, Dinner, Snacks, Desserts, and Drinks.">
+  <title>TasteBook – Delicious Recipes at Your Fingertips</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ==================== HEADER & NAVIGATION BAR ==================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="TasteBook Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" width="32" height="32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="18" cy="18" r="16.5" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M12 10.5C12 9.67 12.67 9 13.5 9H23.5C24.33 9 25 9.67 25 10.5V25.5C25 26.33 24.33 27 23.5 27H13.5C12.67 27 12 26.33 12 25.5V10.5Z" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M15.5 9V27" stroke="currentColor" stroke-width="1.3"/>
+            <path d="M18.5 14.5H22M18.5 18H22" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-title">TasteBook</span>
+          <span class="brand-tagline">Delicious Recipes at Your Fingertips</span>
+        </span>
+      </a>
+
+      <!-- Pure CSS Mobile Menu Toggle (No JavaScript) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#recipes" class="nav-link">Recipes</a></li>
+          <li><a href="#categories" class="nav-link">Categories</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#recipe-details" class="nav-cta">Recipe Guide</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ==================== 1. HOMEPAGE HERO SECTION ==================== -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Issue No. 14 &bull; TasteBook Culinary Magazine</p>
+          <h1>Discover the Joy of Cooking</h1>
+          <p class="hero-subtitle">
+            From fragrant saffron biriyani and blistered wood-fired pizza to comforting morning pancakes and rich chocolate cake—explore thoughtfully tested recipes crafted for everyday home kitchens.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#recipes" class="btn btn-primary">Explore Recipes</a>
+            <a href="#categories" class="btn btn-secondary">Browse Categories</a>
+          </div>
+
+          <dl class="hero-stats">
+            <div class="stat-item">
+              <dt>Tested Recipes</dt>
+              <dd>120+</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Food Categories</dt>
+              <dd>6 Curated</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Kitchen Guides</dt>
+              <dd>Step-by-Step</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-frame">
+            <img src="images/hero-feast.jpg" alt="Warm rustic wooden table spread with homemade saffron biriyani, artisan pizza, herbs, and ceramic stoneware" width="900" height="720">
+            <figcaption class="hero-caption-card">
+              <span class="caption-badge">Editor's Table</span>
+              <strong>Autumn Hearth &amp; Spice Collection</strong>
+              <span>Handpicked dishes from our test kitchen</span>
+            </figcaption>
+          </figure>
+          <figure class="hero-inset-card" aria-hidden="true">
+            <img src="images/chocolate-cake.jpg" alt="" width="240" height="240">
+            <span>Sweet Finishes</span>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SEARCH SECTION ==================== -->
+    <section id="search" class="search-section" aria-label="Search Recipes">
+      <div class="container">
+        <div class="search-box-card">
+          <div class="search-header">
+            <h2>Find Your Next Favourite Dish</h2>
+            <p>Search by dish name, ingredient, or jump straight to a trending recipe.</p>
+          </div>
+
+          <form class="search-form" action="#recipes" method="get" role="search">
+            <div class="search-input-group">
+              <span class="search-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="7"/>
+                  <path d="M20 20L16.2 16.2"/>
+                </svg>
+              </span>
+              <label for="recipe-search" class="sr-only">Search favourite recipes</label>
+              <input
+                type="search"
+                id="recipe-search"
+                name="q"
+                list="recipe-suggestions"
+                placeholder="Search Biriyani, Pizza, Pasta, Burger, Pancakes, Chocolate Cake..."
+                autocomplete="off">
+              <datalist id="recipe-suggestions">
+                <option value="Royal Dum Biriyani">Dinner &bull; 75 mins</option>
+                <option value="Artisan Margherita Pizza">Dinner &bull; 40 mins</option>
+                <option value="Creamy Tuscan Garlic Pasta">Lunch &bull; 30 mins</option>
+                <option value="Classic Brioche Smash Burger">Lunch &bull; 27 mins</option>
+                <option value="Fluffy Buttermilk Pancakes">Breakfast &bull; 25 mins</option>
+                <option value="Decadent Chocolate Ganache Cake">Desserts &bull; 65 mins</option>
+                <option value="Crispy Herb Tomato Bruschetta">Snacks &bull; 23 mins</option>
+                <option value="Iced Spiced Chai Vanilla Latte">Drinks &bull; 10 mins</option>
+              </datalist>
+            </div>
+            <button type="submit" class="btn btn-primary search-btn">Find Recipes</button>
+          </form>
+
+          <div class="quick-tags" aria-label="Quick recipe shortcuts">
+            <span class="quick-label">Popular Searches:</span>
+            <a href="#modal-biriyani" class="tag-pill">Biriyani</a>
+            <a href="#modal-pizza" class="tag-pill">Pizza</a>
+            <a href="#modal-pasta" class="tag-pill">Pasta</a>
+            <a href="#modal-burger" class="tag-pill">Burger</a>
+            <a href="#modal-pancakes" class="tag-pill">Pancakes</a>
+            <a href="#modal-cake" class="tag-pill">Chocolate Cake</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. FOOD CATEGORIES ==================== -->
+    <section id="categories" class="section categories-section">
+      <div class="container">
+        <header class="section-heading">
+          <p class="eyebrow">Curated By Craving</p>
+          <h2>Explore Food Categories</h2>
+          <p class="section-lead">Whether you are planning a unhurried Sunday breakfast or a comforting late-night dessert, browse by occasion.</p>
+        </header>
+
+        <div class="categories-grid">
+          <a href="#recipes" class="category-card">
+            <div class="category-thumb">
+              <img src="images/pancakes.jpg" alt="Golden buttermilk pancakes with maple syrup" loading="lazy">
+            </div>
+            <div class="category-info">
+              <span class="category-count">18 Recipes</span>
+              <h3>Breakfast</h3>
+              <p>Fluffy pancakes, warm bakes, and sunlit morning favourites.</p>
+            </div>
+          </a>
+
+          <a href="#recipes" class="category-card">
+            <div class="category-thumb">
+              <img src="images/pasta.jpg" alt="Creamy Tuscan garlic pasta in ceramic bowl" loading="lazy">
+            </div>
+            <div class="category-info">
+              <span class="category-count">24 Recipes</span>
+              <h3>Lunch</h3>
+              <p>Wholesome pasta bowls, artisanal burgers, and hearty plates.</p>
+            </div>
+          </a>
+
+          <a href="#recipes" class="category-card">
+            <div class="category-thumb">
+              <img src="images/biriyani.jpg" alt="Aromatic saffron biriyani in rustic handi bowl" loading="lazy">
+            </div>
+            <div class="category-info">
+              <span class="category-count">32 Recipes</span>
+              <h3>Dinner</h3>
+              <p>Fragrant slow-cooked biriyani, wood-fired pizza, and mains.</p>
+            </div>
+          </a>
+
+          <a href="#recipes" class="category-card">
+            <div class="category-thumb">
+              <img src="images/bruschetta.jpg" alt="Crispy toasted tomato basil bruschetta" loading="lazy">
+            </div>
+            <div class="category-info">
+              <span class="category-count">16 Recipes</span>
+              <h3>Snacks</h3>
+              <p>Crisp bruschetta, savoury nibbles, and golden tea-time bites.</p>
+            </div>
+          </a>
+
+          <a href="#recipes" class="category-card">
+            <div class="category-thumb">
+              <img src="images/chocolate-cake.jpg" alt="Rich dark chocolate layer cake slice" loading="lazy">
+            </div>
+            <div class="category-info">
+              <span class="category-count">22 Recipes</span>
+              <h3>Desserts</h3>
+              <p>Velvety chocolate cakes, silky ganaches, and bakery classics.</p>
+            </div>
+          </a>
+
+          <a href="#recipes" class="category-card">
+            <div class="category-thumb">
+              <img src="images/iced-latte.jpg" alt="Iced spiced chai vanilla latte in ribbed glass" loading="lazy">
+            </div>
+            <div class="category-info">
+              <span class="category-count">14 Recipes</span>
+              <h3>Drinks</h3>
+              <p>Spiced iced lattes, brewed chais, and refreshing infusions.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. POPULAR RECIPES (WITH PURE CSS CATEGORY FILTER) ==================== -->
+    <section id="recipes" class="section recipes-section">
+      <div class="container">
+        <header class="section-heading">
+          <p class="eyebrow">Reader Favourites</p>
+          <h2>Popular Recipes</h2>
+          <p class="section-lead">Filter by category or select any dish to view full ingredients, timings, difficulty, and step-by-step instructions.</p>
+        </header>
+
+        <!-- Pure CSS Radio Filter Inputs (must precede .recipes-grid) -->
+        <input type="radio" id="filter-all" name="recipe-filter" class="filter-radio" checked>
+        <input type="radio" id="filter-breakfast" name="recipe-filter" class="filter-radio">
+        <input type="radio" id="filter-lunch" name="recipe-filter" class="filter-radio">
+        <input type="radio" id="filter-dinner" name="recipe-filter" class="filter-radio">
+        <input type="radio" id="filter-snacks" name="recipe-filter" class="filter-radio">
+        <input type="radio" id="filter-desserts" name="recipe-filter" class="filter-radio">
+        <input type="radio" id="filter-drinks" name="recipe-filter" class="filter-radio">
+
+        <div class="filter-bar" role="group" aria-label="Filter recipes by category">
+          <label for="filter-all" class="filter-pill">All Recipes</label>
+          <label for="filter-breakfast" class="filter-pill">Breakfast</label>
+          <label for="filter-lunch" class="filter-pill">Lunch</label>
+          <label for="filter-dinner" class="filter-pill">Dinner</label>
+          <label for="filter-snacks" class="filter-pill">Snacks</label>
+          <label for="filter-desserts" class="filter-pill">Desserts</label>
+          <label for="filter-drinks" class="filter-pill">Drinks</label>
+        </div>
+
+        <div class="recipes-grid">
+
+          <!-- 1. Biriyani -->
+          <article id="recipe-biriyani" class="recipe-card" data-category="dinner">
+            <div class="recipe-media">
+              <img src="images/biriyani.jpg" alt="Royal Hyderabadi Dum Biriyani garnished with crispy onions and mint" loading="lazy">
+              <span class="badge-category">Dinner</span>
+              <span class="badge-difficulty medium">Medium</span>
+            </div>
+            <div class="recipe-body">
+              <h3>Royal Dum Biriyani</h3>
+              <p>Fragrant aged basmati rice layered with spiced marinated tender chicken, saffron milk, caramelized onions, and fresh mint.</p>
+              <ul class="recipe-meta">
+                <li><strong>Prep:</strong> 30 mins</li>
+                <li><strong>Cook:</strong> 45 mins</li>
+                <li><strong>Serves:</strong> 4</li>
+              </ul>
+              <a href="#modal-biriyani" class="card-link">View Full Recipe &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 2. Pizza -->
+          <article id="recipe-pizza" class="recipe-card" data-category="dinner">
+            <div class="recipe-media">
+              <img src="images/pizza.jpg" alt="Wood-fired Artisan Margherita Pizza with melted mozzarella and basil" loading="lazy">
+              <span class="badge-category">Dinner</span>
+              <span class="badge-difficulty medium">Medium</span>
+            </div>
+            <div class="recipe-body">
+              <h3>Artisan Margherita Pizza</h3>
+              <p>Blistered golden sourdough crust topped with crushed San Marzano tomatoes, creamy buffalo mozzarella, and sweet basil leaves.</p>
+              <ul class="recipe-meta">
+                <li><strong>Prep:</strong> 25 mins</li>
+                <li><strong>Cook:</strong> 15 mins</li>
+                <li><strong>Serves:</strong> 2</li>
+              </ul>
+              <a href="#modal-pizza" class="card-link">View Full Recipe &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 3. Pasta -->
+          <article id="recipe-pasta" class="recipe-card" data-category="lunch">
+            <div class="recipe-media">
+              <img src="images/pasta.jpg" alt="Creamy Tuscan Garlic Pasta with shaved parmesan and sun-dried tomatoes" loading="lazy">
+              <span class="badge-category">Lunch</span>
+              <span class="badge-difficulty easy">Easy</span>
+            </div>
+            <div class="recipe-body">
+              <h3>Creamy Tuscan Garlic Pasta</h3>
+              <p>Silky fettuccine ribbons tossed in roasted garlic parmesan cream sauce with sun-dried tomatoes and fresh Italian herbs.</p>
+              <ul class="recipe-meta">
+                <li><strong>Prep:</strong> 10 mins</li>
+                <li><strong>Cook:</strong> 20 mins</li>
+                <li><strong>Serves:</strong> 3</li>
+              </ul>
+              <a href="#modal-pasta" class="card-link">View Full Recipe &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 4. Burger -->
+          <article id="recipe-burger" class="recipe-card" data-category="lunch">
+            <div class="recipe-media">
+              <img src="images/burger.jpg" alt="Classic Brioche Smash Burger with melted aged cheddar and caramelized onions" loading="lazy">
+              <span class="badge-category">Lunch</span>
+              <span class="badge-difficulty easy">Easy</span>
+            </div>
+            <div class="recipe-body">
+              <h3>Classic Brioche Smash Burger</h3>
+              <p>Crisp-edged seared double patty stacked on toasted butter brioche with melted aged cheddar, jammy onions, and house sauce.</p>
+              <ul class="recipe-meta">
+                <li><strong>Prep:</strong> 15 mins</li>
+                <li><strong>Cook:</strong> 12 mins</li>
+                <li><strong>Serves:</strong> 2</li>
+              </ul>
+              <a href="#modal-burger" class="card-link">View Full Recipe &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 5. Pancakes -->
+          <article id="recipe-pancakes" class="recipe-card" data-category="breakfast">
+            <div class="recipe-media">
+              <img src="images/pancakes.jpg" alt="Stack of fluffy buttermilk pancakes topped with butter, maple syrup, and berries" loading="lazy">
+              <span class="badge-category">Breakfast</span>
+              <span class="badge-difficulty easy">Easy</span>
+            </div>
+            <div class="recipe-body">
+              <h3>Fluffy Buttermilk Pancakes</h3>
+              <p>Cloud-soft golden griddle cakes infused with Madagascar vanilla, crowned with cultured butter, berries, and warm maple syrup.</p>
+              <ul class="recipe-meta">
+                <li><strong>Prep:</strong> 10 mins</li>
+                <li><strong>Cook:</strong> 15 mins</li>
+                <li><strong>Serves:</strong> 3</li>
+              </ul>
+              <a href="#modal-pancakes" class="card-link">View Full Recipe &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 6. Chocolate Cake -->
+          <article id="recipe-cake" class="recipe-card" data-category="desserts">
+            <div class="recipe-media">
+              <img src="images/chocolate-cake.jpg" alt="Decadent dark chocolate layer cake slice with glossy ganache" loading="lazy">
+              <span class="badge-category">Desserts</span>
+              <span class="badge-difficulty medium">Medium</span>
+            </div>
+            <div class="recipe-body">
+              <h3>Decadent Chocolate Cake</h3>
+              <p>Moist espresso-kissed dark cocoa sponge layered with silky bittersweet Belgian chocolate ganache and toasted cocoa nibs.</p>
+              <ul class="recipe-meta">
+                <li><strong>Prep:</strong> 30 mins</li>
+                <li><strong>Cook:</strong> 35 mins</li>
+                <li><strong>Serves:</strong> 8</li>
+              </ul>
+              <a href="#modal-cake" class="card-link">View Full Recipe &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 7. Bruschetta (Snacks) -->
+          <article id="recipe-bruschetta" class="recipe-card" data-category="snacks">
+            <div class="recipe-media">
+              <img src="images/bruschetta.jpg" alt="Crispy sourdough bruschetta topped with heirloom tomatoes and basil" loading="lazy">
+              <span class="badge-category">Snacks</span>
+              <span class="badge-difficulty easy">Easy</span>
+            </div>
+            <div class="recipe-body">
+              <h3>Crispy Herb Tomato Bruschetta</h3>
+              <p>Garlic-rubbed toasted sourdough slices piled with sweet vine tomatoes, extra-virgin olive oil, torn basil, and aged balsamic.</p>
+              <ul class="recipe-meta">
+                <li><strong>Prep:</strong> 15 mins</li>
+                <li><strong>Cook:</strong> 8 mins</li>
+                <li><strong>Serves:</strong> 4</li>
+              </ul>
+              <a href="#modal-bruschetta" class="card-link">View Full Recipe &rarr;</a>
+            </div>
+          </article>
+
+          <!-- 8. Iced Chai Latte (Drinks) -->
+          <article id="recipe-latte" class="recipe-card" data-category="drinks">
+            <div class="recipe-media">
+              <img src="images/iced-latte.jpg" alt="Iced spiced chai vanilla latte in ribbed glass with cinnamon stick" loading="lazy">
+              <span class="badge-category">Drinks</span>
+              <span class="badge-difficulty easy">Easy</span>
+            </div>
+            <div class="recipe-body">
+              <h3>Iced Spiced Chai Vanilla Latte</h3>
+              <p>Bold Assam tea steeped with cardamom, cinnamon, and star anise, poured over ice with velvety oat milk and vanilla cream.</p>
+              <ul class="recipe-meta">
+                <li><strong>Prep:</strong> 5 mins</li>
+                <li><strong>Cook:</strong> 5 mins</li>
+                <li><strong>Serves:</strong> 2</li>
+              </ul>
+              <a href="#modal-latte" class="card-link">View Full Recipe &rarr;</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. RECIPE DETAILS SHOWCASE (ON-PAGE GUIDE) ==================== -->
+    <section id="recipe-details" class="section details-showcase-section">
+      <div class="container">
+        <header class="section-heading">
+          <p class="eyebrow">Step-By-Step Kitchen Guide</p>
+          <h2>Inside the Recipe Book</h2>
+          <p class="section-lead">Switch between our most-requested recipes below to inspect full ingredients, timing, difficulty, and step-by-step instructions.</p>
+        </header>
+
+        <!-- Pure CSS Tab Switcher -->
+        <input type="radio" id="tab-biriyani" name="detail-tab" class="detail-tab-radio" checked>
+        <input type="radio" id="tab-pizza" name="detail-tab" class="detail-tab-radio">
+        <input type="radio" id="tab-cake" name="detail-tab" class="detail-tab-radio">
+
+        <div class="detail-tabs-nav" role="tablist" aria-label="Featured recipe instructions">
+          <label for="tab-biriyani" class="detail-tab-btn">Royal Dum Biriyani</label>
+          <label for="tab-pizza" class="detail-tab-btn">Artisan Margherita Pizza</label>
+          <label for="tab-cake" class="detail-tab-btn">Decadent Chocolate Cake</label>
+        </div>
+
+        <!-- Panel 1: Biriyani -->
+        <article class="detail-panel" id="panel-biriyani">
+          <div class="detail-panel-header">
+            <div class="detail-panel-img">
+              <img src="images/biriyani.jpg" alt="Royal Dum Biriyani prepared in copper handi">
+            </div>
+            <div class="detail-panel-intro">
+              <span class="eyebrow">Dinner &bull; Signature Dish</span>
+              <h3>Royal Hyderabadi Dum Biriyani</h3>
+              <p>Slow-steamed in a sealed pot so every long grain of basmati absorbs fragrant saffron, roasted whole spices, and tender spiced marinated chicken.</p>
+              <div class="detail-stats-grid">
+                <div class="detail-stat">
+                  <span>Prep Time</span>
+                  <strong>30 mins</strong>
+                </div>
+                <div class="detail-stat">
+                  <span>Cook Time</span>
+                  <strong>45 mins</strong>
+                </div>
+                <div class="detail-stat">
+                  <span>Difficulty</span>
+                  <strong>Medium</strong>
+                </div>
+                <div class="detail-stat">
+                  <span>Servings</span>
+                  <strong>4 Plates</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-columns">
+            <div class="ingredients-box">
+              <h4>Ingredients</h4>
+              <ul class="ingredients-list">
+                <li>2 cups aged long-grain basmati rice, soaked 30 mins</li>
+                <li>600g bone-in chicken thighs, cut into medium pieces</li>
+                <li>3/4 cup thick plain yogurt &amp; 1 tbsp ginger-garlic paste</li>
+                <li>2 large red onions, thinly sliced and fried golden</li>
+                <li>1 pinch saffron threads steeped in 3 tbsp warm milk</li>
+                <li>Whole spices: 4 green cardamom, 1 bay leaf, 4 cloves, 1 cinnamon stick</li>
+                <li>1 tsp Kashmiri red chilli, 1/2 tsp turmeric, 1 tsp garam masala</li>
+                <li>1/2 cup chopped fresh mint and coriander leaves, 3 tbsp ghee</li>
+              </ul>
+            </div>
+
+            <div class="instructions-box">
+              <h4>Cooking Instructions</h4>
+              <ol class="steps-list">
+                <li><strong>Marinate the base:</strong> Whisk yogurt, ginger-garlic paste, chilli, turmeric, garam masala, half the crispy onions, herbs, and salt. Coat chicken and chill for 30 minutes.</li>
+                <li><strong>Parboil the rice:</strong> Bring 6 cups salted water to a rolling boil with whole spices. Cook soaked basmati for 5 minutes until 70% tender, then drain.</li>
+                <li><strong>Layer in heavy pot:</strong> Spread marinated chicken across a heavy Dutch oven. Spoon parboiled rice over top, then drizzle saffron milk, ghee, remaining herbs, and crispy onions.</li>
+                <li><strong>Seal &amp; slow-cook (Dum):</strong> Cover tightly with foil and lid. Cook 5 minutes over medium heat, then place over a warm skillet on low heat for 25 minutes. Rest 10 minutes before fluffing.</li>
+              </ol>
+            </div>
+          </div>
+        </article>
+
+        <!-- Panel 2: Pizza -->
+        <article class="detail-panel" id="panel-pizza">
+          <div class="detail-panel-header">
+            <div class="detail-panel-img">
+              <img src="images/pizza.jpg" alt="Wood-fired Artisan Margherita Pizza">
+            </div>
+            <div class="detail-panel-intro">
+              <span class="eyebrow">Dinner &bull; Italian Classic</span>
+              <h3>Artisan Margherita Pizza</h3>
+              <p>Crisp, airy leopard-spotted crust baked on a scorching hot steel or stone, finished with sweet uncooked tomato sauce and milky fresh mozzarella.</p>
+              <div class="detail-stats-grid">
+                <div class="detail-stat">
+                  <span>Prep Time</span>
+                  <strong>25 mins</strong>
+                </div>
+                <div class="detail-stat">
+                  <span>Cook Time</span>
+                  <strong>15 mins</strong>
+                </div>
+                <div class="detail-stat">
+                  <span>Difficulty</span>
+                  <strong>Medium</strong>
+                </div>
+                <div class="detail-stat">
+                  <span>Servings</span>
+                  <strong>2 Pizzas</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-columns">
+            <div class="ingredients-box">
+              <h4>Ingredients</h4>
+              <ul class="ingredients-list">
+                <li>2 balls artisanal pizza dough (250g each), room temperature</li>
+                <li>1 cup crushed San Marzano tomatoes, drained lightly</li>
+                <li>200g fresh buffalo mozzarella, torn and patted dry</li>
+                <li>1 clove garlic, finely grated</li>
+                <li>12 fresh sweet basil leaves</li>
+                <li>2 tbsp extra-virgin olive oil &amp; flaky sea salt</li>
+                <li>Semolina flour for dusting the baking peel</li>
+              </ul>
+            </div>
+
+            <div class="instructions-box">
+              <h4>Cooking Instructions</h4>
+              <ol class="steps-list">
+                <li><strong>Preheat intensely:</strong> Place a baking stone or inverted sheet pan on the top rack and heat your oven to 260&deg;C (500&deg;F) for at least 35 minutes.</li>
+                <li><strong>Whisk bright sauce:</strong> Stir crushed tomatoes with grated garlic, a pinch of flaky sea salt, and 1 tablespoon olive oil—no cooking needed.</li>
+                <li><strong>Stretch &amp; top:</strong> Gently press dough from center outward on semolina-dusted parchment, leaving a 2cm puffy rim. Spread thin tomato sauce and scatter torn mozzarella.</li>
+                <li><strong>Bake until blistered:</strong> Slide onto hot stone and bake 8–10 minutes until crust chars lightly and cheese bubbles. Finish with fresh basil and olive oil drizzle.</li>
+              </ol>
+            </div>
+          </div>
+        </article>
+
+        <!-- Panel 3: Chocolate Cake -->
+        <article class="detail-panel" id="panel-cake">
+          <div class="detail-panel-header">
+            <div class="detail-panel-img">
+              <img src="images/chocolate-cake.jpg" alt="Decadent Dark Chocolate Ganache Cake slice">
+            </div>
+            <div class="detail-panel-intro">
+              <span class="eyebrow">Desserts &bull; Bakery Favourite</span>
+              <h3>Decadent Chocolate Ganache Cake</h3>
+              <p>Two tender layers of Dutch-process cocoa sponge enriched with buttermilk and freshly brewed espresso, cloaked in velvety dark chocolate ganache.</p>
+              <div class="detail-stats-grid">
+                <div class="detail-stat">
+                  <span>Prep Time</span>
+                  <strong>30 mins</strong>
+                </div>
+                <div class="detail-stat">
+                  <span>Cook Time</span>
+                  <strong>35 mins</strong>
+                </div>
+                <div class="detail-stat">
+                  <span>Difficulty</span>
+                  <strong>Medium</strong>
+                </div>
+                <div class="detail-stat">
+                  <span>Servings</span>
+                  <strong>8 Slices</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="detail-columns">
+            <div class="ingredients-box">
+              <h4>Ingredients</h4>
+              <ul class="ingredients-list">
+                <li>1 3/4 cups all-purpose flour &amp; 3/4 cup Dutch-process cocoa powder</li>
+                <li>1 1/2 cups caster sugar &amp; 1/2 cup light brown sugar</li>
+                <li>2 large eggs, room temperature &amp; 1 cup buttermilk</li>
+                <li>1/2 cup neutral oil &amp; 3/4 cup hot brewed espresso</li>
+                <li>1 1/2 tsp baking powder, 1 tsp baking soda, 1 tsp vanilla extract</li>
+                <li>Ganache: 250g 70% dark chocolate chopped + 1 cup warm heavy cream</li>
+              </ul>
+            </div>
+
+            <div class="instructions-box">
+              <h4>Cooking Instructions</h4>
+              <ol class="steps-list">
+                <li><strong>Whisk dry &amp; wet:</strong> Preheat oven to 175&deg;C (350&deg;F). Whisk flour, cocoa, sugars, leaveners, and salt. Stir in eggs, buttermilk, oil, and vanilla until smooth.</li>
+                <li><strong>Bloom the cocoa:</strong> Slowly pour hot espresso into the batter while whisking gently until glossy and fluid. Divide between two greased 8-inch pans.</li>
+                <li><strong>Bake &amp; cool:</strong> Bake 30–35 minutes until a toothpick emerges with a few moist crumbs. Cool completely on wire racks before frosting.</li>
+                <li><strong>Pour silky ganache:</strong> Pour simmering cream over chopped dark chocolate, rest 3 minutes, then stir until mirror-smooth. Chill slightly and frost generously.</li>
+              </ol>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== 7. FEATURED RECIPES ==================== -->
+    <section id="featured" class="section featured-section">
+      <div class="container">
+        <header class="section-heading">
+          <p class="eyebrow">Chef's Spotlight</p>
+          <h2>Featured &amp; Trending Dishes</h2>
+          <p class="section-lead">Special creations currently trending across the TasteBook kitchen community.</p>
+        </header>
+
+        <div class="featured-layout">
+          <article class="featured-hero-card">
+            <div class="featured-hero-media">
+              <img src="images/biriyani.jpg" alt="Featured Royal Hyderabadi Biriyani" loading="lazy">
+              <span class="trending-pill">Trending #1 This Week</span>
+            </div>
+            <div class="featured-hero-content">
+              <span class="eyebrow">Chef's Pick &bull; Dinner</span>
+              <h3>Royal Saffron Dum Biriyani</h3>
+              <p>Celebrated for its delicate floral aroma and caramelized onion sweetness, our signature biriyani technique guarantees fluffy, separate rice grains every single time.</p>
+              <ul class="recipe-meta">
+                <li><strong>Prep:</strong> 30 mins</li>
+                <li><strong>Cook:</strong> 45 mins</li>
+                <li><strong>Difficulty:</strong> Medium</li>
+              </ul>
+              <a href="#modal-biriyani" class="btn btn-primary">Read Full Recipe</a>
+            </div>
+          </article>
+
+          <div class="featured-side-stack">
+            <article class="featured-mini-card">
+              <img src="images/pancakes.jpg" alt="Trending Buttermilk Pancakes" loading="lazy">
+              <div class="featured-mini-body">
+                <span class="eyebrow">Weekend Morning Trend</span>
+                <h3>Fluffy Buttermilk Pancakes</h3>
+                <p>Tall, golden, and lightly crisped at the edges with pure maple glaze.</p>
+                <a href="#modal-pancakes" class="card-link">Open Recipe &rarr;</a>
+              </div>
+            </article>
+
+            <article class="featured-mini-card">
+              <img src="images/chocolate-cake.jpg" alt="Trending Dark Chocolate Ganache Cake" loading="lazy">
+              <div class="featured-mini-body">
+                <span class="eyebrow">Reader Favourite Bake</span>
+                <h3>Decadent Chocolate Cake</h3>
+                <p>Deep cocoa flavour balanced with espresso and satin dark ganache.</p>
+                <a href="#modal-cake" class="card-link">Open Recipe &rarr;</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. ABOUT US ==================== -->
+    <section id="about" class="section about-section">
+      <div class="container about-grid">
+        <div class="about-collage">
+          <figure class="about-media-primary">
+            <img src="images/hero-feast.jpg" alt="Warm sunlit TasteBook dining table spread with home-cooked dishes, herbs, and stoneware" loading="lazy">
+          </figure>
+          <figure class="about-media-secondary">
+            <img src="images/bruschetta.jpg" alt="Freshly toasted sourdough bruschetta with heirloom tomatoes and basil" loading="lazy">
+          </figure>
+        </div>
+
+        <div class="about-content">
+          <p class="eyebrow">Our Story</p>
+          <h2>Crafted for Home Cooks Who Savour Every Moment</h2>
+          <p>
+            <strong>TasteBook</strong> began around a warm family dining table with a handwritten notebook full of cherished spice blends, Sunday pasta sauces, and celebration cakes. Today, we bring that same warmth online as an editorial cooking magazine built for modern home kitchens.
+          </p>
+          <p>
+            Every recipe we publish is tested multiple times for reliable measurements, clear timing, and honest ingredients—so whether you are baking your very first chocolate cake or hosting friends for biriyani night, you can cook with confidence.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-item">
+              <h4>Triple-Tested Kitchens</h4>
+              <p>Exact prep times, temperatures, and clear visual cues in every step.</p>
+            </div>
+            <div class="pillar-item">
+              <h4>Honest Ingredients</h4>
+              <p>Pantry staples paired with fresh seasonal produce and warm spices.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. CONTACT SECTION ==================== -->
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">Get In Touch</p>
+          <h2>Share a Recipe or Say Hello</h2>
+          <p>
+            Have a question about an ingredient swap, want to request a traditional family dish, or interested in collaborating with the TasteBook editorial team? We would love to hear from you.
+          </p>
+
+          <ul class="contact-details">
+            <li>
+              <strong>Editorial Desk:</strong>
+              <span>hello@tastebook-magazine.com</span>
+            </li>
+            <li>
+              <strong>Test Kitchen Hours:</strong>
+              <span>Mon – Fri, 9:00 AM – 6:00 PM</span>
+            </li>
+          </ul>
+
+          <div class="social-block">
+            <span class="social-heading">Follow Our Kitchen</span>
+            <div class="social-links">
+              <a href="#contact" class="social-link" aria-label="TasteBook on Instagram">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="3" y="3" width="18" height="18" rx="5"/>
+                  <circle cx="12" cy="12" r="4"/>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                </svg>
+                <span>Instagram</span>
+              </a>
+              <a href="#contact" class="social-link" aria-label="TasteBook on Pinterest">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M9.5 19.5L11.5 11.5M10.5 14C11.5 15 14 15 15 13C16 11 14.5 8.5 12 8.5C9.5 8.5 8.5 10.5 9 12"/>
+                </svg>
+                <span>Pinterest</span>
+              </a>
+              <a href="#contact" class="social-link" aria-label="TasteBook on YouTube">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <rect x="2.5" y="5.5" width="19" height="13" rx="4"/>
+                  <polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/>
+                </svg>
+                <span>YouTube</span>
+              </a>
+              <a href="#contact" class="social-link" aria-label="TasteBook on Facebook">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M13 21V12.5H15.5L16 9.5H13V8C13 7.2 13.4 6.5 14.5 6.5H16V4H13.8C11.5 4 10.3 5.3 10.3 7.6V9.5H8.2V12.5H10.3V21"/>
+                </svg>
+                <span>Facebook</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <div id="contact-success" class="form-success-banner" role="status">
+            <strong>Thank you for writing to TasteBook!</strong> Your note has been prepared—our kitchen editors appreciate your message.
+            <a href="#contact" class="dismiss-link">Dismiss</a>
+          </div>
+
+          <form class="contact-form" action="#contact-success" method="get">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contact-name">Your Name</label>
+                <input type="text" id="contact-name" name="name" placeholder="e.g., Aarav Sharma" required>
+              </div>
+              <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" name="email" placeholder="you@example.com" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-topic">Topic</label>
+              <select id="contact-topic" name="topic">
+                <option value="request">Request a Recipe</option>
+                <option value="question">Cooking Question</option>
+                <option value="collab">Editorial Collaboration</option>
+                <option value="feedback">Website Feedback</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="4" placeholder="Tell us which dish you'd like to cook next..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== 10. FOOTER ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand brand-light">
+          <span class="brand-title">TasteBook</span>
+        </a>
+        <p class="footer-desc">
+          Delicious Recipes at Your Fingertips. A warm, thoughtfully curated culinary magazine celebrating homemade meals and timeless kitchen craft.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#recipes">Recipes</a></li>
+          <li><a href="#categories">Categories</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Popular Dishes</h3>
+        <ul>
+          <li><a href="#modal-biriyani">Royal Dum Biriyani</a></li>
+          <li><a href="#modal-pizza">Margherita Pizza</a></li>
+          <li><a href="#modal-pasta">Creamy Garlic Pasta</a></li>
+          <li><a href="#modal-pancakes">Buttermilk Pancakes</a></li>
+          <li><a href="#modal-cake">Chocolate Cake</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Categories</h3>
+        <ul>
+          <li><a href="#categories">Breakfast &amp; Brunch</a></li>
+          <li><a href="#categories">Lunch &amp; Dinner</a></li>
+          <li><a href="#categories">Snacks &amp; Bites</a></li>
+          <li><a href="#categories">Desserts &amp; Baking</a></li>
+          <li><a href="#categories">Artisanal Drinks</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 TasteBook – Delicious Recipes at Your Fingertips. All rights reserved.</p>
+        <p class="footer-note">Crafted with warmth in pure HTML5 &amp; CSS3.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PURE CSS (:target) RECIPE DETAIL MODALS ==================== -->
+
+  <!-- Modal: Biriyani -->
+  <div id="modal-biriyani" class="recipe-modal" role="dialog" aria-modal="true" aria-labelledby="title-biriyani">
+    <a href="#recipes" class="modal-backdrop" aria-label="Close recipe details"></a>
+    <div class="modal-card">
+      <a href="#recipes" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-header">
+        <img src="images/biriyani.jpg" alt="Royal Dum Biriyani">
+        <div class="modal-title-wrap">
+          <span class="eyebrow">Dinner &bull; Difficulty: Medium</span>
+          <h3 id="title-biriyani">Royal Dum Biriyani</h3>
+          <div class="modal-timings">
+            <span><strong>Prep:</strong> 30 mins</span>
+            <span><strong>Cook:</strong> 45 mins</span>
+            <span><strong>Serves:</strong> 4</span>
+          </div>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4>Ingredients</h4>
+          <ul>
+            <li>2 cups aged basmati rice, soaked 30 mins</li>
+            <li>600g chicken thighs, marinated in yogurt &amp; ginger-garlic</li>
+            <li>2 sliced red onions, fried golden crisp</li>
+            <li>Saffron threads soaked in 3 tbsp warm milk</li>
+            <li>Cardamom, cloves, cinnamon stick, bay leaf, mint &amp; ghee</li>
+          </ul>
+        </div>
+        <div class="modal-section">
+          <h4>Step-by-Step Instructions</h4>
+          <ol>
+            <li>Marinate chicken with yogurt, spices, crispy onions, and fresh mint for 30 minutes.</li>
+            <li>Boil basmati rice with whole spices until 70% cooked, then drain gently.</li>
+            <li>Layer rice over marinated chicken in a heavy pot; drizzle saffron milk and ghee.</li>
+            <li>Seal tightly and slow-steam (dum) on low heat for 25 minutes. Fluff and serve warm.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Pizza -->
+  <div id="modal-pizza" class="recipe-modal" role="dialog" aria-modal="true" aria-labelledby="title-pizza">
+    <a href="#recipes" class="modal-backdrop" aria-label="Close recipe details"></a>
+    <div class="modal-card">
+      <a href="#recipes" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-header">
+        <img src="images/pizza.jpg" alt="Artisan Margherita Pizza">
+        <div class="modal-title-wrap">
+          <span class="eyebrow">Dinner &bull; Difficulty: Medium</span>
+          <h3 id="title-pizza">Artisan Margherita Pizza</h3>
+          <div class="modal-timings">
+            <span><strong>Prep:</strong> 25 mins</span>
+            <span><strong>Cook:</strong> 15 mins</span>
+            <span><strong>Serves:</strong> 2</span>
+          </div>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4>Ingredients</h4>
+          <ul>
+            <li>500g fermented sourdough pizza dough</li>
+            <li>1 cup crushed San Marzano tomatoes &amp; 1 grated garlic clove</li>
+            <li>200g fresh buffalo mozzarella, torn &amp; drained</li>
+            <li>Fresh sweet basil leaves, extra-virgin olive oil &amp; sea salt</li>
+          </ul>
+        </div>
+        <div class="modal-section">
+          <h4>Step-by-Step Instructions</h4>
+          <ol>
+            <li>Preheat baking stone at 260&deg;C (500&deg;F) for 35 minutes.</li>
+            <li>Stretch dough into 12-inch rounds, keeping an airy outer rim.</li>
+            <li>Spread crushed garlic tomato sauce and dot evenly with mozzarella.</li>
+            <li>Bake 8–10 minutes until golden and blistered; top with basil and olive oil.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Pasta -->
+  <div id="modal-pasta" class="recipe-modal" role="dialog" aria-modal="true" aria-labelledby="title-pasta">
+    <a href="#recipes" class="modal-backdrop" aria-label="Close recipe details"></a>
+    <div class="modal-card">
+      <a href="#recipes" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-header">
+        <img src="images/pasta.jpg" alt="Creamy Tuscan Garlic Pasta">
+        <div class="modal-title-wrap">
+          <span class="eyebrow">Lunch &bull; Difficulty: Easy</span>
+          <h3 id="title-pasta">Creamy Tuscan Garlic Pasta</h3>
+          <div class="modal-timings">
+            <span><strong>Prep:</strong> 10 mins</span>
+            <span><strong>Cook:</strong> 20 mins</span>
+            <span><strong>Serves:</strong> 3</span>
+          </div>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4>Ingredients</h4>
+          <ul>
+            <li>300g bronze-die fettuccine pasta</li>
+            <li>4 cloves garlic, minced &amp; 2 tbsp unsalted butter</li>
+            <li>1 cup heavy cream &amp; 3/4 cup freshly grated Parmigiano-Reggiano</li>
+            <li>1/3 cup chopped sun-dried tomatoes, fresh basil &amp; black pepper</li>
+          </ul>
+        </div>
+        <div class="modal-section">
+          <h4>Step-by-Step Instructions</h4>
+          <ol>
+            <li>Boil fettuccine in salted water until al dente; reserve 1/2 cup pasta water.</li>
+            <li>Saute garlic and sun-dried tomatoes in butter for 2 minutes until fragrant.</li>
+            <li>Simmer cream gently, stir in parmesan until glossy, and season with pepper.</li>
+            <li>Toss pasta with sauce and splash of pasta water; finish with fresh basil.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Burger -->
+  <div id="modal-burger" class="recipe-modal" role="dialog" aria-modal="true" aria-labelledby="title-burger">
+    <a href="#recipes" class="modal-backdrop" aria-label="Close recipe details"></a>
+    <div class="modal-card">
+      <a href="#recipes" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-header">
+        <img src="images/burger.jpg" alt="Classic Brioche Smash Burger">
+        <div class="modal-title-wrap">
+          <span class="eyebrow">Lunch &bull; Difficulty: Easy</span>
+          <h3 id="title-burger">Classic Brioche Smash Burger</h3>
+          <div class="modal-timings">
+            <span><strong>Prep:</strong> 15 mins</span>
+            <span><strong>Cook:</strong> 12 mins</span>
+            <span><strong>Serves:</strong> 2</span>
+          </div>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4>Ingredients</h4>
+          <ul>
+            <li>2 toasted butter brioche burger buns</li>
+            <li>320g ground chuck (80/20), shaped into 4 loose balls</li>
+            <li>4 slices sharp aged cheddar cheese</li>
+            <li>Caramelized onions, crisp butter lettuce &amp; smoky garlic aioli</li>
+          </ul>
+        </div>
+        <div class="modal-section">
+          <h4>Step-by-Step Instructions</h4>
+          <ol>
+            <li>Toast buttered brioche buns cut-side down on a hot cast-iron skillet.</li>
+            <li>Smash patties thin onto screaming-hot skillet, season with salt and pepper.</li>
+            <li>Sear 2 minutes until lacy edges form, flip, and melt cheddar immediately.</li>
+            <li>Stack double patties onto buns with aioli, caramelized onions, and lettuce.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Pancakes -->
+  <div id="modal-pancakes" class="recipe-modal" role="dialog" aria-modal="true" aria-labelledby="title-pancakes">
+    <a href="#recipes" class="modal-backdrop" aria-label="Close recipe details"></a>
+    <div class="modal-card">
+      <a href="#recipes" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-header">
+        <img src="images/pancakes.jpg" alt="Fluffy Buttermilk Pancakes">
+        <div class="modal-title-wrap">
+          <span class="eyebrow">Breakfast &bull; Difficulty: Easy</span>
+          <h3 id="title-pancakes">Fluffy Buttermilk Pancakes</h3>
+          <div class="modal-timings">
+            <span><strong>Prep:</strong> 10 mins</span>
+            <span><strong>Cook:</strong> 15 mins</span>
+            <span><strong>Serves:</strong> 3</span>
+          </div>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4>Ingredients</h4>
+          <ul>
+            <li>1 1/2 cups all-purpose flour, 2 tbsp sugar &amp; 1 tbsp baking powder</li>
+            <li>1 1/4 cups buttermilk, 1 large egg &amp; 3 tbsp melted butter</li>
+            <li>1 tsp pure vanilla extract &amp; pinch of sea salt</li>
+            <li>Toppings: fresh berries, butter pat &amp; pure amber maple syrup</li>
+          </ul>
+        </div>
+        <div class="modal-section">
+          <h4>Step-by-Step Instructions</h4>
+          <ol>
+            <li>Whisk dry ingredients in a bowl; whisk buttermilk, egg, butter, and vanilla separately.</li>
+            <li>Fold wet into dry gently—leave a few small lumps and rest batter 5 minutes.</li>
+            <li>Ladle 1/4 cup batter onto lightly buttered medium-low griddle until bubbles form.</li>
+            <li>Flip once and cook 90 seconds until golden. Stack warm with berries and maple syrup.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Chocolate Cake -->
+  <div id="modal-cake" class="recipe-modal" role="dialog" aria-modal="true" aria-labelledby="title-cake">
+    <a href="#recipes" class="modal-backdrop" aria-label="Close recipe details"></a>
+    <div class="modal-card">
+      <a href="#recipes" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-header">
+        <img src="images/chocolate-cake.jpg" alt="Decadent Chocolate Cake">
+        <div class="modal-title-wrap">
+          <span class="eyebrow">Desserts &bull; Difficulty: Medium</span>
+          <h3 id="title-cake">Decadent Chocolate Cake</h3>
+          <div class="modal-timings">
+            <span><strong>Prep:</strong> 30 mins</span>
+            <span><strong>Cook:</strong> 35 mins</span>
+            <span><strong>Serves:</strong> 8</span>
+          </div>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4>Ingredients</h4>
+          <ul>
+            <li>1 3/4 cups flour, 3/4 cup Dutch cocoa, 2 cups mixed sugars</li>
+            <li>2 eggs, 1 cup buttermilk, 1/2 cup oil &amp; 3/4 cup hot espresso</li>
+            <li>1 1/2 tsp baking powder, 1 tsp baking soda &amp; vanilla extract</li>
+            <li>250g 70% dark chocolate + 1 cup warm heavy cream for ganache</li>
+          </ul>
+        </div>
+        <div class="modal-section">
+          <h4>Step-by-Step Instructions</h4>
+          <ol>
+            <li>Combine dry ingredients, then whisk in eggs, buttermilk, oil, and hot espresso.</li>
+            <li>Divide into two lined 8-inch tins and bake at 175&deg;C for 30–35 minutes.</li>
+            <li>Cool sponges completely while melting dark chocolate into warm cream.</li>
+            <li>Swirl silky chocolate ganache between layers and across the top.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Bruschetta -->
+  <div id="modal-bruschetta" class="recipe-modal" role="dialog" aria-modal="true" aria-labelledby="title-bruschetta">
+    <a href="#recipes" class="modal-backdrop" aria-label="Close recipe details"></a>
+    <div class="modal-card">
+      <a href="#recipes" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-header">
+        <img src="images/bruschetta.jpg" alt="Crispy Herb Tomato Bruschetta">
+        <div class="modal-title-wrap">
+          <span class="eyebrow">Snacks &bull; Difficulty: Easy</span>
+          <h3 id="title-bruschetta">Crispy Herb Tomato Bruschetta</h3>
+          <div class="modal-timings">
+            <span><strong>Prep:</strong> 15 mins</span>
+            <span><strong>Cook:</strong> 8 mins</span>
+            <span><strong>Serves:</strong> 4</span>
+          </div>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4>Ingredients</h4>
+          <ul>
+            <li>8 thick diagonal slices rustic sourdough baguette</li>
+            <li>4 ripe heirloom tomatoes, seeded and finely diced</li>
+            <li>2 cloves garlic (1 minced, 1 halved for rubbing toast)</li>
+            <li>1/4 cup ribboned fresh basil, 3 tbsp olive oil &amp; balsamic glaze</li>
+          </ul>
+        </div>
+        <div class="modal-section">
+          <h4>Step-by-Step Instructions</h4>
+          <ol>
+            <li>Brush sourdough slices with olive oil and toast until crisp and golden.</li>
+            <li>Rub warm toasted bread lightly with the halved raw garlic clove.</li>
+            <li>Toss diced tomatoes with basil, minced garlic, olive oil, and flaky salt.</li>
+            <li>Spoon tomato medley onto warm toast and finish with balsamic glaze.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Iced Spiced Chai Vanilla Latte -->
+  <div id="modal-latte" class="recipe-modal" role="dialog" aria-modal="true" aria-labelledby="title-latte">
+    <a href="#recipes" class="modal-backdrop" aria-label="Close recipe details"></a>
+    <div class="modal-card">
+      <a href="#recipes" class="modal-close" aria-label="Close modal">&times;</a>
+      <div class="modal-header">
+        <img src="images/iced-latte.jpg" alt="Iced Spiced Chai Vanilla Latte">
+        <div class="modal-title-wrap">
+          <span class="eyebrow">Drinks &bull; Difficulty: Easy</span>
+          <h3 id="title-latte">Iced Spiced Chai Vanilla Latte</h3>
+          <div class="modal-timings">
+            <span><strong>Prep:</strong> 5 mins</span>
+            <span><strong>Cook:</strong> 5 mins</span>
+            <span><strong>Serves:</strong> 2</span>
+          </div>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h4>Ingredients</h4>
+          <ul>
+            <li>2 tbsp loose Assam black tea leaves &amp; 1 cup filtered water</li>
+            <li>4 crushed green cardamom pods, 1 cinnamon stick &amp; 1 star anise</li>
+            <li>2 tbsp brown sugar or maple syrup &amp; 1/2 tsp vanilla bean paste</li>
+            <li>1 1/2 cups chilled oat or whole milk &amp; plenty of ice cubes</li>
+          </ul>
+        </div>
+        <div class="modal-section">
+          <h4>Step-by-Step Instructions</h4>
+          <ol>
+            <li>Simmer water with cardamom, cinnamon, and star anise for 3 minutes.</li>
+            <li>Remove from heat, add Assam tea and brown sugar, and steep 4 minutes.</li>
+            <li>Strain chai concentrate into a pitcher with vanilla and chill briefly.</li>
+            <li>Fill tall glasses with ice and cold milk, then pour spiced chai over top.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
